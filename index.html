@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UkrainiX · FTC team #25709 from Kyiv, Ukraine</title>
+  <meta name="description" content="UkrainiX is a student robotics team from Kyiv and the first active Ukrainian team in FIRST Tech Challenge. We build robots and grow Ukraine’s robotics community, even in wartime.">
+  <meta name="theme-color" content="#0E318B">
+  <link rel="icon" href="images/logo/cat.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Icons used across the page. Use one with: <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg> -->
+<svg aria-hidden="true" class="icon-sprite" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 6 8-6"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21.5 3.5L10.5 13.5M21.5 3.5l-7 18-4-8-8-4z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3.5h2V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2.5l8.5 4.75v9.5L12 21.5l-8.5-4.75v-9.5z"/><path d="M3.5 7.25L12 12l8.5-4.75M12 12v9.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-robot" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V5M9.5 12.5v1M14.5 12.5v1M9.5 16h5M2.5 12v3M21.5 12v3"/><circle cx="12" cy="3.6" r="1.4"/></symbol>
+  <symbol id="i-boat" viewBox="0 0 24 24"><path d="M3 14h18l-2.6 4.5H5.6z"/><path d="M7 14V9.5h6.5L17 14M10 9.5V6.5h2.5"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M2.8 20c0-3.4 2.8-6.1 6.2-6.1s6.2 2.7 6.2 6.1M15.5 14.2c3.1-.4 5.7 1.9 5.7 5.3"/></symbol>
+  <symbol id="i-brick" viewBox="0 0 24 24"><rect x="3" y="10" width="18" height="10" rx="2"/><rect x="6" y="6" width="4" height="4" rx="1"/><rect x="14" y="6" width="4" height="4" rx="1"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9.5L4 20z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7.5 3.5h9v5.5a4.5 4.5 0 0 1-9 0z"/><path d="M7.5 5.5H4.5a3.2 3.2 0 0 0 3.4 4.4M16.5 5.5h3a3.2 3.2 0 0 1-3.4 4.4M12 13.5v3.5M8 20.5h8M9.5 17h5l.5 3.5H9z"/></symbol>
+</svg>
+
+<!-- =====================================================================
+     HEADER: a bar that stays at the top on phones and tablets,
+     and a slim menu fixed on the left on computers (1200px and wider).
+     ===================================================================== -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <!-- LOGO: all logo files live in images/logo/. To change them for a season or event, see README.md -->
+    <a class="logo" href="#top"><img class="logo__img" src="images/logo/logo.svg" alt="UkrainiX, back to top" width="147" height="100"></a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">
+      <svg aria-hidden="true" class="icon icon--open"><use href="#i-menu"></use></svg>
+      <svg aria-hidden="true" class="icon icon--close"><use href="#i-close"></use></svg>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="Main">
+      <a href="#news">News</a>
+      <a href="#what-we-do">What we do</a>
+      <a href="#partners">Partners</a>
+      <a href="#events">Events</a>
+      <a href="#projects">Projects</a>
+      <a href="#story">Our story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <!-- Shown only in the computer sidebar, under the menu -->
+    <div class="site-header__extra">
+      <a class="btn btn--yellow site-header__cta" href="#contact">Contact us</a>
+      <p class="socials socials--small">
+        <a href="https://www.instagram.com/ukrainix_ftc/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" class="icon"><use href="#i-instagram"></use></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61555867451798" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true" class="icon"><use href="#i-facebook"></use></svg></a>
+        <a href="mailto:ukrainix.ftc@gmail.com" aria-label="Email"><svg aria-hidden="true" class="icon"><use href="#i-mail"></use></svg></a>
+      </p>
+    </div>
+  </div>
+</header>
+
+<!-- =====================================================================
+     HERO
+     ===================================================================== -->
+<div class="hero" id="top">
+  <span class="triangle triangle--top-left" aria-hidden="true"></span>
+  <span class="triangle triangle--orange" aria-hidden="true"></span>
+  <span class="triangle triangle--yellow" aria-hidden="true"></span>
+
+  <div class="container hero__inner">
+    <!-- Round badge with the primary logo (images/logo/logo-primary.svg) -->
+    <div class="badge">
+      <img class="badge__logo" src="images/logo/logo-primary.svg" alt="UkrainiX logo" width="353" height="190">
+    </div>
+
+    <div class="hero__text">
+      <span class="pill pill--yellow">FTC team #25709 · Kyiv, Ukraine</span>
+      <h1 class="hero__title" translate="no">UKRAINIX</h1>
+      <p class="hero__tagline">Growing robotics in Ukraine, even in wartime</p>
+      <p class="hero__lead">We are a student robotics team from Kyiv and the first active Ukrainian team in FIRST Tech Challenge, a worldwide competition where students design, build and program their own robots. Since 2024 we’ve helped Ukraine go from no active teams in this competition to a community of ten, and we keep our events going through blackouts and air raids.</p>
+      <a class="btn btn--yellow btn--big" href="#contact">Contact us <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- =====================================================================
+     LATEST NEWS
+     HOW TO ADD NEWS: copy one <article> block below and paste it at the TOP
+     of the list (newest first). Keep 8 cards: delete the last one.
+     Two kinds of card:
+       1. Photo card: class="news-card news-card--photo", has an <img>.
+       2. Colour card: class="news-card news-card--blue"
+          (or --yellow, --orange, --outline), has a big date instead of a photo.
+     On a computer the cards form a 4 x 2 grid, so alternate the two kinds
+     to keep the checkerboard look. On phones they become a swipe row.
+     ===================================================================== -->
+<section class="section" id="news" aria-labelledby="news-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" id="news-title">Latest news</h2>
+        <p class="section-lead">Upcoming events, results and new projects from our team and from Ukraine’s young robotics community. The newest item comes first, and you’ll find even more on our Facebook page.</p>
+      </div>
+      <a class="btn btn--outline section-head__btn" href="https://www.facebook.com/profile.php?id=61555867451798" target="_blank" rel="noopener">All news on Facebook <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+    </div>
+
+    <div class="news-grid">
+
+      <!-- NEWS CARD (colour) -->
+      <article class="news-card news-card--blue">
+        <p class="news-card__date"><b>12</b> December 2026</p>
+        <div>
+          <span class="pill pill--yellow">Coming up</span>
+          <h3 class="news-card__title">Robot Games and a free LEGO class</h3>
+          <p class="news-card__text">Saturday, 12:00 to 15:00, in a shelter in Vyshhorod: an open FTC training for teams and a free LEGO sumo class for children aged 9 to 12.</p>
+        </div>
+      </article>
+
+      <!-- NEWS CARD (photo) -->
+      <article class="news-card news-card--photo">
+        <img src="images/photo-blue.svg" alt="UkrainiX and MechaniX testing robots" loading="lazy" width="800" height="600">
+        <div class="news-card__body">
+          <p class="news-card__meta"><span class="pill pill--blue">FTC</span> 29 Nov 2026</p>
+          <h3 class="news-card__title">New mechanisms on test</h3>
+          <p class="news-card__text">We and our friends from team MechaniX upgraded our robots and tried out new mechanisms together.</p>
+        </div>
+      </article>
+
+      <!-- NEWS CARD (colour) -->
+      <article class="news-card news-card--yellow">
+        <p class="news-card__date"><b>24</b> November 2026</p>
+        <div>
+          <span class="pill pill--blue">Community</span>
+          <h3 class="news-card__title">Off to the world final</h3>
+          <p class="news-card__text">The new girls’ team of our partner Op[ti]mum won Ukraine’s ROBOTICA tournament and will represent Ukraine at the WRO International Final in Puerto Rico.</p>
+        </div>
+      </article>
+
+      <!-- NEWS CARD (photo) -->
+      <article class="news-card news-card--photo">
+        <img src="images/photo-yellow.svg" alt="LituanicaX Robot Games in Vilnius" loading="lazy" width="800" height="600">
+        <div class="news-card__body">
+          <p class="news-card__meta"><span class="pill pill--blue">Partners</span> 15 Nov 2026</p>
+          <h3 class="news-card__title">Robot Games in Vilnius</h3>
+          <p class="news-card__text">We joined LituanicaX Robot Games, with more than 50 teams, and streamed the matches live to Ukraine.</p>
+        </div>
+      </article>
+
+      <!-- NEWS CARD (photo) -->
+      <article class="news-card news-card--photo">
+        <img src="images/photo-cream.svg" alt="Open training in a shelter in Vyshhorod" loading="lazy" width="800" height="600">
+        <div class="news-card__body">
+          <p class="news-card__meta"><span class="pill pill--blue">Robot Games</span> 24 Oct 2026</p>
+          <h3 class="news-card__title">A new season, in a bomb shelter</h3>
+          <p class="news-card__text">Our first event of 2026-27 was an open training in a Vyshhorod shelter: the new rules, the field, robot testing, and how to program a robot to drive by itself.</p>
+        </div>
+      </article>
+
+      <!-- NEWS CARD (colour) -->
+      <article class="news-card news-card--outline">
+        <p class="news-card__date"><b>13</b> September 2026</p>
+        <div>
+          <span class="pill pill--blue">Water drone</span>
+          <h3 class="news-card__title">Our water drone gets a camera</h3>
+          <p class="news-card__text">The first test with a camera came after more than a day of air raid alerts. Next: a steadier signal and a camera you can aim.</p>
+        </div>
+      </article>
+
+      <!-- NEWS CARD (photo) -->
+      <article class="news-card news-card--photo">
+        <img src="images/photo-muted.svg" alt="The UkrainiX odometry module" loading="lazy" width="800" height="600">
+        <div class="news-card__body">
+          <p class="news-card__meta"><span class="pill pill--blue">Projects</span> Aug 2026</p>
+          <h3 class="news-card__title">We built our own position sensor</h3>
+          <p class="news-card__text">Ready-made odometry, which tells a robot where it is on the field, is expensive and hard to get in Ukraine. So we made our own that any FTC robot can use.</p>
+        </div>
+      </article>
+
+      <!-- NEWS CARD (colour) -->
+      <article class="news-card news-card--orange">
+        <p class="news-card__date"><b>8</b> March 2026</p>
+        <div>
+          <span class="pill pill--blue">Award</span>
+          <h3 class="news-card__title">Reach Award in Vilnius</h3>
+          <p class="news-card__text">8th of 20 teams at the Lithuania Championship, and an award for bringing new people into robotics.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <a class="btn btn--outline news-more" href="https://www.facebook.com/profile.php?id=61555867451798" target="_blank" rel="noopener">All news on Facebook <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+  </div>
+</section>
+
+<!-- =====================================================================
+     WHAT WE DO (tabs). Each tab button opens the panel with the same number.
+     ===================================================================== -->
+<section class="section section--flush-top" id="what-we-do" aria-labelledby="wwd-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" id="wwd-title">What we do</h2>
+        <p class="section-lead">We are students who build competition robots, and we use what we learn to help robotics grow across Ukraine. Our work has three directions: competing in FIRST Tech Challenge, building a water drone for real research, and helping new teams get started. All three share one goal: a clear path for Ukrainian students from their first LEGO robot to real engineering.</p>
+      </div>
+    </div>
+
+    <div class="tabs" data-tabs>
+      <div class="tabs__list" role="tablist" aria-label="What we do">
+        <button class="tab" role="tab" id="wwd-tab-1" aria-controls="wwd-panel-1" aria-selected="true"><svg aria-hidden="true" class="icon"><use href="#i-robot"></use></svg>FTC</button>
+        <button class="tab" role="tab" id="wwd-tab-2" aria-controls="wwd-panel-2" aria-selected="false" tabindex="-1"><svg aria-hidden="true" class="icon"><use href="#i-boat"></use></svg>Water drone</button>
+        <button class="tab" role="tab" id="wwd-tab-3" aria-controls="wwd-panel-3" aria-selected="false" tabindex="-1"><svg aria-hidden="true" class="icon"><use href="#i-team"></use></svg>Creating new teams</button>
+      </div>
+
+      <!-- Panel 1: FTC -->
+      <div class="tabs__panel" role="tabpanel" id="wwd-panel-1" aria-labelledby="wwd-tab-1">
+        <div class="features">
+          <article class="feature">
+            <img src="images/photos/ftc-match.jpg" alt="A match at UkrainiX Robot Games" loading="lazy" width="1200" height="900">
+            <div><h3>What is FTC?</h3><p>FIRST Tech Challenge is an international robotics competition for students in grades 7 to 12, in teams of up to 15. Every season brings a new game. Teams design, build and program a robot to play it, then compete in alliances with other teams.</p></div>
+          </article>
+          <article class="feature feature--flip">
+            <img src="images/photos/robot-3d-printed.jpg" alt="Our 3D-printed competition robot, 2024-25" loading="lazy" width="900" height="1200" style="object-position: 50% 60%">
+            <div><h3>Robots we design ourselves</h3><p>Our 2025-26 robot is about 95% 3D-printed, with a flywheel that launches game pieces and our first lift. On our first robot, fewer than 10% of the parts were bought ready-made.</p></div>
+          </article>
+          <article class="feature">
+            <img src="images/photos/lituanicax-kickoff-2024.jpg" alt="UkrainiX at the LituanicaX kick-off in Lithuania, 2024" loading="lazy" width="1200" height="800">
+            <div><h3>Competing abroad</h3><p>Ukraine had no official FTC tournaments when we started, so we competed in Lithuania and Romania and came home with three awards.</p></div>
+          </article>
+          <article class="feature feature--flip">
+            <img src="images/photos/teams-talking.jpg" alt="Teams talking together at a UkrainiX event" loading="lazy" width="1200" height="675">
+            <div><h3>Sharing what we learn</h3><p>After every tournament we talk openly about our mistakes, and we share what works with other Ukrainian teams.</p></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Panel 2: Water drone -->
+      <div class="tabs__panel" role="tabpanel" id="wwd-panel-2" aria-labelledby="wwd-tab-2" hidden>
+        <div class="features">
+          <article class="feature">
+            <img src="images/photo-cream.svg" alt="The water drone on the water" loading="lazy" width="800" height="600">
+            <div><h3>A boat that checks water</h3><p>A remote-controlled boat for water-quality research. It was designed by our partner Robotikos mokykla, a robotics school in Vilnius.</p></div>
+          </article>
+          <article class="feature feature--flip">
+            <img src="images/photo-yellow.svg" alt="Building the water drone" loading="lazy" width="800" height="600">
+            <div><h3>Built in Kyiv</h3><p>We built it with the student robotics club at KNUBA, Kyiv’s university of construction and architecture: plastic-pipe floats, 3D-printed parts and brushless motors.</p></div>
+          </article>
+          <article class="feature">
+            <img src="images/photo-yellow.svg" alt="The drone’s camera and electronics" loading="lazy" width="800" height="600">
+            <div><h3>Next: sensors</h3><p>Version 2 already carries a camera. Next come sensors for the water’s temperature and pollution, and GPS to map where the drone has been.</p></div>
+          </article>
+          <article class="feature feature--flip">
+            <img src="images/photo-cream.svg" alt="The water drone at an exhibition" loading="lazy" width="800" height="600">
+            <div><h3>Shown and tested</h3><p>We’ve shown it at UkrainiX Robot Games and at Kyiv’s ADDIT EXPO 3D, and it passed its first open-water test in May 2026.</p></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Panel 3: Creating new teams -->
+      <div class="tabs__panel" role="tabpanel" id="wwd-panel-3" aria-labelledby="wwd-tab-3" hidden>
+        <div class="features">
+          <article class="feature">
+            <img src="images/photos/teams-together.jpg" alt="Ukrainian FTC teams together at Robot Games in Kyiv Lyceum No. 21" loading="lazy" width="1200" height="834">
+            <div><h3>From zero to ten teams</h3><p>We’ve helped start or mentor teams in Kyiv, Vyshhorod, Khust, Dnipro and Shepetivka. Ukraine now has ten active FTC teams that train and compete together. <a href="#sister-teams">Meet our sister teams.</a></p></div>
+          </article>
+          <article class="feature feature--flip">
+            <img src="images/photos/ukrx-start-module.jpg" alt="A drive module of UKRX START, our starter robot (3D model)" loading="lazy" width="999" height="683">
+            <div><h3>UKRX START, a starter robot</h3><p>An affordable robot base made only from parts you can buy in Ukraine. It’s simple on purpose, so new teams soon move on to their own designs.</p></div>
+          </article>
+          <article class="feature">
+            <img src="images/photos/online-meeting.jpg" alt="An online meeting of Ukrainian teams" loading="lazy" width="1200" height="590">
+            <div><h3>Help every week</h3><p>Weekly online meetings where any Ukrainian team can bring a technical problem and solve it with others.</p></div>
+          </article>
+          <article class="feature feature--flip">
+            <img src="images/photos/school-visit.jpg" alt="UkrainiX talking to students during a school visit" loading="lazy" width="1200" height="675">
+            <div><h3>Want to start a team?</h3><p>Thinking of starting a robotics team at your school? <a href="#contact">Write to us.</a></p></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     PARTNERS. Rows alternate automatically: every second row is flipped
+     with class "partner--flip". To add a partner, copy one <article>.
+     ===================================================================== -->
+<section class="section section--flush-top" id="partners" aria-labelledby="partners-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" id="partners-title">Our partners</h2>
+        <p class="section-lead">Finding big sponsors in wartime Ukraine is almost impossible, so we rely on friends. These organizations, in Lithuania and in Ukraine, give us robot kits and plastic for 3D printing, invite us to camps and events, and share their know-how. Here is who they are and what each one does with us.</p>
+      </div>
+    </div>
+
+    <div class="partners">
+      <article class="partner">
+        <div class="partner__photo"><img src="images/photos/with-lituanicax-2024.jpg" alt="Our future captain with the LituanicaX team, March 2024" loading="lazy" width="1200" height="900"></div>
+        <div class="partner__text">
+          <p class="partner__top"><span class="partner__num">01 / 04</span><span class="partner__logo">LituanicaX</span></p>
+          <h3>Partnership with LituanicaX</h3>
+          <p class="partner__place"><svg aria-hidden="true" class="icon"><use href="#i-pin"></use></svg>Vilnius, Lithuania</p>
+          <p>LituanicaX is a robotics community that grew from 10 students in an attic to about 250 teams. It was our first partner: it took our future captain onto its team for a season, gave us starter kits, invited us to summer camps, connects its Robot Games with ours and, in 2026, sent us an official FTC game field. It calls UkrainiX a long-term partner.</p>
+          <a class="link" href="https://www.lituanicax.lt" target="_blank" rel="noopener">Visit lituanicax.lt <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="partner partner--flip">
+        <div class="partner__photo"><img src="images/photos/robot-games-3d-plast.jpg" alt="The UkrainiX Robot Games banner with 3D Plast’s logo, next to a field element" loading="lazy" width="900" height="1200" style="object-position: 50% 30%"></div>
+        <div class="partner__text">
+          <p class="partner__top"><span class="partner__num">02 / 04</span><span class="partner__logo">3D Plast</span></p>
+          <h3>Partnership with 3D Plast</h3>
+          <p>3D Plast makes plastic for 3D printing. Its filament is in almost every part of our robots: our 2025-26 robot is about 95% printed with it. It also supplies filament to other teams in our community.</p>
+          <a class="link" href="https://3dplast.biz" target="_blank" rel="noopener">Visit 3dplast.biz <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="partner">
+        <div class="partner__photo"><img src="images/photo-muted.svg" alt="The water drone designed by Robotikos mokykla" loading="lazy" width="800" height="600"></div>
+        <div class="partner__text">
+          <p class="partner__top"><span class="partner__num">03 / 04</span><span class="partner__logo">Robotikos mokykla</span></p>
+          <h3>Partnership with Robotikos mokykla</h3>
+          <p class="partner__place"><svg aria-hidden="true" class="icon"><use href="#i-pin"></use></svg>Vilnius, Lithuania</p>
+          <p>Robotikos mokykla is a non-profit school that teaches robotics, 3D printing, drones and AI, and has run courses for Ukrainian children since 2022. It designed our water drone, gave us the parts to build it in Ukraine, and gave LEGO kits to the youngest children at our events.</p>
+          <a class="link" href="https://robotikosmokykla.lt" target="_blank" rel="noopener">Visit robotikosmokykla.lt <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="partner partner--flip">
+        <div class="partner__photo"><img src="images/photos/optimum-robot.jpg" alt="The robot of Op[ti]mum’s team #28756 at UkrainiX Robot Games" loading="lazy" width="900" height="1200" style="object-position: 50% 45%"></div>
+        <div class="partner__text">
+          <p class="partner__top"><span class="partner__num">04 / 04</span><span class="partner__logo">Op[ti]mum</span></p>
+          <h3>Partnership with Op[ti]mum</h3>
+          <p class="partner__place"><svg aria-hidden="true" class="icon"><use href="#i-pin"></use></svg>Khust, Ukraine</p>
+          <p>Op[ti]mum is a robotics club for students aged 8 to 18, founded in 2017. We knew them from LEGO competitions, and with our encouragement they started an FTC team in 2024. Today they co-organize UkrainiX Robot Games and host Khust Drone Arena.</p>
+          <a class="link" href="https://optimum-robotics.club" target="_blank" rel="noopener">Visit optimum-robotics.club <svg aria-hidden="true" class="icon"><use href="#i-external"></use></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SISTER TEAMS. Teams we helped start.
+     HOW TO ADD A TEAM: copy one <article class="team-card"> block and paste it
+     just ABOVE the "Your school next?" card, which always stays last.
+     Change the initials, team number, city, name and text.
+     The badge colours alternate by themselves. When a team has a logo, put
+     <img src="images/team-logo.png" alt=""> inside the badge instead of the letters.
+     ===================================================================== -->
+<section class="section section--flush-top" id="sister-teams" aria-labelledby="sister-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" id="sister-title">Our sister teams</h2>
+        <p class="section-lead">A new FTC team needs a robot, a place to train and someone who knows the rules, and all three are hard to find in Ukraine. So we help new teams through their first season: we visit schools and colleges, find robots for them to train on, and answer questions on weekly online calls. These teams started with our help and still train with us.</p>
+      </div>
+    </div>
+
+    <div class="team-grid">
+
+      <!-- TEAM CARD -->
+      <article class="team-card">
+        <div class="team-card__badge" aria-hidden="true">G7</div>
+        <p class="team-card__meta"><span class="pill pill--blue">FTC #30806</span> Kyiv</p>
+        <h3 class="team-card__name">Group 7 Robotics</h3>
+        <p>Students of Kyiv Industrial Vocational College at KNUBA. The team started in summer 2025, after we visited the college following a night of shelling, and its first robot came from LituanicaX through us. In its first season it finished 3rd in UkrainiX Robot Games and competed in Vilnius.</p>
+      </article>
+
+      <!-- TEAM CARD -->
+      <article class="team-card">
+        <div class="team-card__badge" aria-hidden="true">G1</div>
+        <p class="team-card__meta"><span class="pill pill--blue">FTC #34036</span> Shepetivka</p>
+        <h3 class="team-card__name">Shep G1</h3>
+        <p>The team of Shepetivka Gymnasium No. 1. It joined Ukraine’s first FTC kick-off in September 2025, where it got a robot to train on, a gift from LituanicaX. It played its first season in UkrainiX Robot Games.</p>
+      </article>
+
+      <!-- Always the last card -->
+      <a class="team-card team-card--join" href="#contact">
+        <span class="team-card__badge" aria-hidden="true"><svg aria-hidden="true" class="icon"><use href="#i-plus"></use></svg></span>
+        <span class="team-card__name">Your school next?</span>
+        <span>We help new teams get started: a starter robot to learn on, training together and weekly online calls. Write to us.</span>
+        <span class="link">Start a team <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     EVENTS (blue band, tabs). Update the text when plans change.
+     ===================================================================== -->
+<section class="section section--blue" id="events" aria-labelledby="events-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title section-title--two-tone" id="events-title"><span>Our</span> <span>events</span></h2>
+        <p class="section-lead">When we started, Ukraine had no FTC competitions of its own. So we don’t wait for events to come to Ukraine: we organize them. Here are the four kinds of events we run, from robot tournaments and open trainings for teams to LEGO classes for younger children.</p>
+      </div>
+    </div>
+
+    <div class="tabs tabs--light" data-tabs>
+      <div class="tabs__list" role="tablist" aria-label="Events">
+        <button class="tab" role="tab" id="ev-tab-1" aria-controls="ev-panel-1" aria-selected="true"><svg aria-hidden="true" class="icon"><use href="#i-robot"></use></svg>Robot Games</button>
+        <button class="tab" role="tab" id="ev-tab-2" aria-controls="ev-panel-2" aria-selected="false" tabindex="-1"><svg aria-hidden="true" class="icon"><use href="#i-brick"></use></svg>LEGO</button>
+        <button class="tab" role="tab" id="ev-tab-3" aria-controls="ev-panel-3" aria-selected="false" tabindex="-1"><svg aria-hidden="true" class="icon"><use href="#i-chat"></use></svg>Online &amp; offline meetings</button>
+        <button class="tab" role="tab" id="ev-tab-4" aria-controls="ev-panel-4" aria-selected="false" tabindex="-1"><svg aria-hidden="true" class="icon"><use href="#i-heart"></use></svg>Charity &amp; non-STEM</button>
+      </div>
+
+      <!-- Panel 1: Robot Games -->
+      <div class="tabs__panel" role="tabpanel" id="ev-panel-1" aria-labelledby="ev-tab-1">
+        <div class="event">
+          <div class="event__text">
+            <p class="event__pills"><span class="pill pill--blue"><svg aria-hidden="true" class="icon"><use href="#i-calendar"></use></svg>Since 2024</span><span class="pill pill--line"><svg aria-hidden="true" class="icon"><use href="#i-pin"></use></svg>Kyiv region</span></p>
+            <h3 class="event__title">UkrainiX <em>Robot games</em></h3>
+            <p>Our own robotics events. They follow FIRST Tech Challenge rules but are open to any age and any electronics, so every team can take part. They began in 2024 as a live video link with LituanicaX’s Robot Games in Vilnius. For two seasons they were tournaments, because Ukraine had no FTC competitions of its own; in 2025-26 we ran four rounds at KNUBA in Kyiv with up to nine teams, through blackouts and air raids.</p>
+            <p>Now that Ukraine’s teams can stand on their own, Robot Games are open trainings, held in a shelter in Vyshhorod, where new teams learn the rules, test their robots and learn to program.</p>
+            <a class="btn btn--blue" href="https://www.facebook.com/profile.php?id=61555867451798" target="_blank" rel="noopener">See upcoming events <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+          </div>
+          <img class="event__img event__img--a" src="images/photos/robot-games-match.jpg" alt="A Robot Games match" loading="lazy" width="984" height="1200" style="object-position: 50% 65%">
+          <img class="event__img event__img--b" src="images/photos/robot-games-teams.jpg" alt="Teams with their robots at UkrainiX Robot Games" loading="lazy" width="1200" height="634">
+          <img class="event__img event__img--c" src="images/photos/robot-games-cups.jpg" alt="Cups and the banner of UkrainiX Robot Games" loading="lazy" width="1080" height="730">
+        </div>
+      </div>
+
+      <!-- Panel 2: LEGO -->
+      <div class="tabs__panel" role="tabpanel" id="ev-panel-2" aria-labelledby="ev-tab-2" hidden>
+        <div class="event">
+          <div class="event__text">
+            <p class="event__pills"><span class="pill pill--blue">Ages 8 to 12</span><span class="pill pill--line">Free</span></p>
+            <h3 class="event__title">Start with LEGO</h3>
+            <p>Most of us started with LEGO robotics, and FTC is the next step. Since spring 2025, children who are too young for FTC build and program LEGO robots with us: sumo battles, slalom and line-following.</p>
+            <p>Our next free LEGO sumo class for children aged 9 to 12 is on 12 December 2026 in Vyshhorod.</p>
+            <a class="btn btn--blue" href="#contact">Ask about the next class <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+          </div>
+          <img class="event__img event__img--a" src="images/photos/lego-kids.jpg" alt="Young LEGO participants with their robots and certificates" loading="lazy" width="1200" height="900">
+          <img class="event__img event__img--b" src="images/photos/lego-sumo.jpg" alt="A LEGO sumo battle" loading="lazy" width="1200" height="900">
+          <img class="event__img event__img--c" src="images/photos/young-participants.jpg" alt="Young participants with their robot at Robot Games" loading="lazy" width="900" height="1200" style="object-position: 50% 55%">
+        </div>
+      </div>
+
+      <!-- Panel 3: Meetings -->
+      <div class="tabs__panel" role="tabpanel" id="ev-panel-3" aria-labelledby="ev-tab-3" hidden>
+        <div class="event">
+          <div class="event__text">
+            <p class="event__pills"><span class="pill pill--blue">Every week</span><span class="pill pill--line">Online and in person</span></p>
+            <h3 class="event__title">Learn together</h3>
+            <p>Each season opens with a kick-off where teams meet the new game. During the season we hold rules sessions and weekly technical calls open to every Ukrainian team, and we train together with other teams in person when it’s safe.</p>
+            <p>Team Fusion from the USA joins us online at weekends.</p>
+            <a class="btn btn--blue" href="#contact">Join a meeting <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+          </div>
+          <img class="event__img event__img--a" src="images/photos/online-meeting-cad.jpg" alt="An online meeting of teams, looking at a robot design" loading="lazy" width="1200" height="479">
+          <img class="event__img event__img--b" src="images/photos/kickoff-2025.jpg" alt="Teams at the season kick-off at KNUBA in Kyiv" loading="lazy" width="1200" height="725">
+          <img class="event__img event__img--c" src="images/photos/teams-testing.jpg" alt="Two teams testing robots" loading="lazy" width="1200" height="904">
+        </div>
+      </div>
+
+      <!-- Panel 4: Charity & non-STEM -->
+      <div class="tabs__panel" role="tabpanel" id="ev-panel-4" aria-labelledby="ev-tab-4" hidden>
+        <div class="event">
+          <div class="event__text">
+            <p class="event__pills"><span class="pill pill--blue">Charity</span><span class="pill pill--line">Sport · Volunteering</span></p>
+            <h3 class="event__title">More than robots</h3>
+            <p>For four years in a row we’ve joined Kyiv’s Chestnut Run, a charity run whose donations buy equipment for Ukraine’s children’s heart surgery center. Our robot comes along and hands out sweets to passers-by.</p>
+            <p>We’ve also run the Vilnius Marathon with LituanicaX, and we volunteer as judges at robotics tournaments for younger students.</p>
+            <a class="btn btn--blue" href="#contact">Get in touch <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+          </div>
+          <img class="event__img event__img--a" src="images/photos/run-with-lituanicax.jpg" alt="UkrainiX and LituanicaX with Ukrainian and Lithuanian flags at a run" loading="lazy" width="1200" height="900">
+          <img class="event__img event__img--b" src="images/photos/chestnut-run.jpg" alt="The team and our robot at the Chestnut Run" loading="lazy" width="900" height="1200" style="object-position: 50% 45%">
+          <img class="event__img event__img--c" src="images/photos/judging.jpg" alt="A UkrainiX member judging at the ROBOTICA tournament" loading="lazy" width="1200" height="800">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="cross-stitch" aria-hidden="true"></div>
+</section>
+
+<!-- =====================================================================
+     PROJECTS (slider). Each <article class="slide"> is one project.
+     Swipe on phones, arrows on computers. Update the "01 / 05" numbers if
+     you add or remove a slide. Remove a button if there’s no file yet.
+     ===================================================================== -->
+<section class="section" id="projects" aria-labelledby="projects-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" id="projects-title">What we’ve built</h2>
+        <p class="section-lead">Robot parts are expensive and hard to get in Ukraine, so we design most of our own and 3D-print them. Everything below was designed and built by our team: our competition robots, the starter robot we share with new teams, our own position sensor and the water drone.</p>
+      </div>
+    </div>
+
+    <div class="slider slider--projects" data-slider>
+      <button class="round-btn slider__prev" type="button" data-prev aria-label="Previous project"><svg aria-hidden="true" class="icon"><use href="#i-arrow-left"></use></svg></button>
+      <div class="slider__frame">
+        <img class="slider__cat" src="images/logo/cat.svg" alt="" width="190" height="168">
+        <div class="slider__track" tabindex="0" role="region" aria-label="Projects, scroll sideways">
+
+          <article class="slide project">
+            <img class="project__img" src="images/photos/robot-decode.jpg" alt="Our DECODE robot, 2025-26" loading="lazy" width="1101" height="1200">
+            <div class="project__text">
+              <p class="project__top"><span class="pill pill--blue">Robot · 2025-26</span><span class="project__count">01 <span>/ 05</span></span></p>
+              <h3 class="project__name">DECODE robot</h3>
+              <p>Our competition robot for the 2025-26 season, improved over six versions. It’s about 95% 3D-printed, launches game pieces with a spinning flywheel, picks them up with a rubber-band intake, and has our first lift.</p>
+              <ul class="chips"><li>6 versions</li><li>95% 3D-printed</li><li>First lift</li></ul>
+              <p class="project__buttons">
+                <a class="btn btn--blue" href="#"><svg aria-hidden="true" class="icon"><use href="#i-doc"></use></svg>Documentation</a>
+                <a class="btn btn--outline" href="#"><svg aria-hidden="true" class="icon"><use href="#i-cube"></use></svg>3D model</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="slide project">
+            <img class="project__img" src="images/photo-muted.svg" alt="The odometry module" loading="lazy" width="800" height="600">
+            <div class="project__text">
+              <p class="project__top"><span class="pill pill--blue">Sensor · 2026</span><span class="project__count">02 <span>/ 05</span></span></p>
+              <h3 class="project__name">Odometry module</h3>
+              <p>A small add-on that tells a robot where it is on the field and which way it’s facing. Ready-made versions are expensive and hard to get in Ukraine, so we made our own, and any FTC robot can use it.</p>
+              <ul class="chips"><li>4 versions</li><li>Magnetic encoder</li><li>Fits any FTC robot</li></ul>
+              <p class="project__buttons">
+                <a class="btn btn--blue" href="#"><svg aria-hidden="true" class="icon"><use href="#i-doc"></use></svg>Documentation</a>
+                <a class="btn btn--outline" href="#"><svg aria-hidden="true" class="icon"><use href="#i-cube"></use></svg>3D model</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="slide project">
+            <img class="project__img" src="images/photos/ukrx-start-v2.jpg" alt="The UKRX START V2 frame (3D model)" loading="lazy" width="942" height="540">
+            <div class="project__text">
+              <p class="project__top"><span class="pill pill--blue">Starter kit · 2025</span><span class="project__count">03 <span>/ 05</span></span></p>
+              <h3 class="project__name">UKRX START</h3>
+              <p>An affordable robot base for new teams, made only from parts you can buy in Ukraine. It’s simple on purpose, so teams learn on it and then build their own designs. Several teams have used it.</p>
+              <ul class="chips"><li>Ukrainian parts</li><li>Holds 50 kg</li><li>Used by several teams</li></ul>
+              <p class="project__buttons">
+                <a class="btn btn--blue" href="#"><svg aria-hidden="true" class="icon"><use href="#i-doc"></use></svg>Documentation</a>
+                <a class="btn btn--outline" href="#"><svg aria-hidden="true" class="icon"><use href="#i-cube"></use></svg>3D model</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="slide project">
+            <img class="project__img" src="images/photo-blue.svg" alt="The water drone" loading="lazy" width="800" height="600">
+            <div class="project__text">
+              <p class="project__top"><span class="pill pill--blue">Research · 2025-26</span><span class="project__count">04 <span>/ 05</span></span></p>
+              <h3 class="project__name">Water drone</h3>
+              <p>A remote-controlled boat for checking water quality, designed by Robotikos mokykla and built by us in Kyiv. Version 2 is more stable, carries a camera and passed its first open-water test.</p>
+              <ul class="chips"><li>Version 2</li><li>Camera</li><li>3D-printed parts</li></ul>
+              <p class="project__buttons">
+                <a class="btn btn--blue" href="#"><svg aria-hidden="true" class="icon"><use href="#i-doc"></use></svg>Documentation</a>
+                <a class="btn btn--outline" href="#"><svg aria-hidden="true" class="icon"><use href="#i-cube"></use></svg>3D model</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="slide project">
+            <img class="project__img" src="images/photos/robot-into-the-deep.jpg" alt="The INTO THE DEEP robot" loading="lazy" width="1200" height="900">
+            <div class="project__text">
+              <p class="project__top"><span class="pill pill--blue">Robot · 2024-25</span><span class="project__count">05 <span>/ 05</span></span></p>
+              <h3 class="project__name">INTO THE DEEP robot</h3>
+              <p>Our first FTC robot, rebuilt three times during our first season. It reached out with a rotating, extending arm and claw, and got a second arm mid-season. Fewer than 10% of its parts were bought ready-made.</p>
+              <ul class="chips"><li>3 versions</li><li>Under 10% bought parts</li><li>Two arms</li></ul>
+              <p class="project__buttons">
+                <a class="btn btn--blue" href="#"><svg aria-hidden="true" class="icon"><use href="#i-doc"></use></svg>Documentation</a>
+                <a class="btn btn--outline" href="#"><svg aria-hidden="true" class="icon"><use href="#i-cube"></use></svg>3D model</a>
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+      <button class="round-btn round-btn--solid slider__next" type="button" data-next aria-label="Next project"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     ACHIEVEMENTS (running line). Write each award ONCE; the script repeats
+     the row so it loops smoothly. Colours: award--blue, --yellow, --outline, --orange.
+     ===================================================================== -->
+<section class="section section--flush-top" id="achievements" aria-labelledby="ach-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" id="ach-title">Our achievements</h2>
+        <p class="section-lead">Awards our team has earned at tournaments in Ukraine and abroad, and milestones from growing robotics at home. We are just as proud of the milestones.</p>
+      </div>
+      <button class="round-btn ticker-toggle" type="button" aria-pressed="false" aria-label="Pause the running line" hidden><svg aria-hidden="true" class="icon icon--pause"><use href="#i-pause"></use></svg><svg aria-hidden="true" class="icon icon--play"><use href="#i-play"></use></svg></button>
+    </div>
+  </div>
+  <div class="ticker">
+    <ul class="ticker__track">
+      <li class="award award--blue"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-trophy"></use></svg></span><h3>Reach Award</h3><p>Lithuania Championship, Vilnius, for bringing new people into robotics. 8th of 20 teams</p><span class="pill">2026</span></li>
+      <li class="award award--yellow"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-robot"></use></svg></span><h3>We organize UkrainiX Robot Games</h3><p>Four rounds at KNUBA in Kyiv in 2025-26, with up to nine teams</p><span class="pill">2025-26</span></li>
+      <li class="award award--outline"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-robot"></use></svg></span><h3>DOU Awards nominee</h3><p>UkrainiX Robot Games were nominated for Ukraine’s DOU Awards 2026</p><span class="pill">2026</span></li>
+      <li class="award award--orange"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-team"></use></svg></span><h3>10 active teams</h3><p>Ukraine’s FTC community, which we helped grow from zero</p><span class="pill">2025</span></li>
+      <li class="award award--blue"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-team"></use></svg></span><h3>5 new teams</h3><p>Helped start in one off-season, in Kyiv, Dnipro and Shepetivka</p><span class="pill">2025</span></li>
+      <li class="award award--yellow"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-team"></use></svg></span><h3>Ukraine’s first FTC kick-off</h3><p>8 teams came to the season opener we organized, a record for Ukraine</p><span class="pill">2025</span></li>
+      <li class="award award--outline"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-trophy"></use></svg></span><h3>“Best friends of LTX”</h3><p>5th place and a special nomination at LituanicaX Robot Games #7, Vilnius</p><span class="pill">2025</span></li>
+      <li class="award award--orange"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-trophy"></use></svg></span><h3>3rd place</h3><p>KSE Software Robotics Hackathon, Kyiv School of Economics</p><span class="pill">2025</span></li>
+      <li class="award award--blue"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-trophy"></use></svg></span><h3>Judges’ Choice Award</h3><p>North Romania League Tournament, Cluj-Napoca, Romania</p><span class="pill">2025</span></li>
+      <li class="award award--yellow"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-trophy"></use></svg></span><h3>Motivate Award</h3><p>Lithuania Championship, Vilnius, our first official FTC event</p><span class="pill">2025</span></li>
+      <li class="award award--outline"><span class="award__icon"><svg aria-hidden="true" class="icon"><use href="#i-heart"></use></svg></span><h3>0 events cancelled</h3><p>Every Robot Games round went ahead, through blackouts and air raids</p><span class="pill">2025-26</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =====================================================================
+     OUR STORY (timeline). Each year button opens the panel with the same number.
+     To add a year: add a button and a panel, and change "--years" below.
+     ===================================================================== -->
+<section class="section section--flush-top" id="story" aria-labelledby="story-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" id="story-title">Our story</h2>
+        <p class="section-lead">How a few students with no team became the start of Ukraine’s FTC community, in three years. Choose a year to read what happened.</p>
+      </div>
+    </div>
+
+    <div class="story" data-tabs style="--years: 5; --active: 1">
+      <div class="timeline" role="tablist" aria-label="Years">
+        <button class="timeline__year" role="tab" id="yr-tab-1" aria-controls="yr-panel-1" aria-selected="false" tabindex="-1"><span class="timeline__dot"></span><span class="timeline__label">2023</span><span class="timeline__note">Before the team</span></button>
+        <button class="timeline__year" role="tab" id="yr-tab-2" aria-controls="yr-panel-2" aria-selected="true"><span class="timeline__dot"></span><span class="timeline__label">2024</span><span class="timeline__note">The team is born</span></button>
+        <button class="timeline__year" role="tab" id="yr-tab-3" aria-controls="yr-panel-3" aria-selected="false" tabindex="-1"><span class="timeline__dot"></span><span class="timeline__label">2025</span><span class="timeline__note">First tournaments</span></button>
+        <button class="timeline__year" role="tab" id="yr-tab-4" aria-controls="yr-panel-4" aria-selected="false" tabindex="-1"><span class="timeline__dot"></span><span class="timeline__label">2026</span><span class="timeline__note">Growing up</span></button>
+        <button class="timeline__year timeline__year--future" role="tab" id="yr-tab-5" aria-controls="yr-panel-5" aria-selected="false" tabindex="-1"><span class="timeline__dot"></span><span class="timeline__label">2027+</span><span class="timeline__note">Future plans</span></button>
+      </div>
+
+      <div class="story__panel" role="tabpanel" id="yr-panel-1" aria-labelledby="yr-tab-1" hidden>
+        <div class="story__text">
+          <p class="story__year">2023</p>
+          <h3>It started with a question</h3>
+          <p>Our founders competed for Ukraine at the FIRST Global Challenge in Singapore. Back home they wanted to keep going in FTC, but Ukraine had no active teams and no money or equipment for one. So our future captain, Ihor, joined a Lithuanian team, LituanicaX, for a season.</p>
+          <ul class="story__moments"><li>Sep: first LituanicaX kick-off in Lithuania</li><li>Oct: FIRST Global Challenge, Singapore</li><li>Ihor joins LituanicaX for a season</li></ul>
+        </div>
+        <div class="story__photos"><img src="images/photo-blue.svg" alt="Team Ukraine at the FIRST Global Challenge" loading="lazy" width="800" height="600"><img src="images/photo-yellow.svg" alt="The LituanicaX kick-off" loading="lazy" width="800" height="600"></div>
+      </div>
+
+      <div class="story__panel" role="tabpanel" id="yr-panel-2" aria-labelledby="yr-tab-2">
+        <div class="story__text">
+          <p class="story__year">2024</p>
+          <h3>Starting at home</h3>
+          <p>The idea was born in January at a LituanicaX event, and we still celebrate that day as our birthday. In May we registered as FTC team #25709. Over the summer the team grew to seven, training in the captain’s living room, while parents became our mentors and built our practice field. In October we moved into Kyiv Lyceum No. 21 and held our first Robot Games, linked live with Vilnius.</p>
+          <ul class="story__moments"><li>Jan: the idea, at a LituanicaX event</li><li>May: registered as FTC team #25709</li><li>Summer: Ukrainian-Lithuanian robotics camp</li><li>Aug: our junior team, UkrainiX Jr.</li><li>Oct: Robot Games #1 at Kyiv Lyceum No. 21</li></ul>
+        </div>
+        <div class="story__photos"><img src="images/photos/team-july-2024.jpg" alt="The first UkrainiX team, July 2024" loading="lazy" width="1200" height="900"><img src="images/photos/robot-games-1-2024.jpg" alt="Our first Robot Games, linked live with Vilnius, 2024" loading="lazy" width="1200" height="900"></div>
+      </div>
+
+      <div class="story__panel" role="tabpanel" id="yr-panel-3" aria-labelledby="yr-tab-3" hidden>
+        <div class="story__text">
+          <p class="story__year">2025</p>
+          <h3>From rookies to community builders</h3>
+          <p>Our first season took us to Lithuania and Romania and brought two awards. Then we turned to helping others: a starter robot anyone in Ukraine can build, a water drone, five new teams and our own league, UkrainiX Robot Games.</p>
+          <ul class="story__moments"><li>Feb: Motivate Award, Vilnius</li><li>Mar: Judges’ Choice Award, Cluj-Napoca</li><li>May: 3rd at the KSE hackathon</li><li>Summer: UKRX START and the water drone</li><li>Sep: Ukraine’s first FTC kick-off, 8 teams</li><li>Oct: UkrainiX Robot Games move to KNUBA</li></ul>
+        </div>
+        <div class="story__photos"><img src="images/photos/kse-hackathon-2025.jpg" alt="The KSE robotics hackathon, May 2025" loading="lazy" width="1200" height="1159"><img src="images/photos/robot-games-1-2025.jpg" alt="UkrainiX Robot Games #1 at KNUBA, October 2025" loading="lazy" width="1200" height="1052"></div>
+      </div>
+
+      <div class="story__panel" role="tabpanel" id="yr-panel-4" aria-labelledby="yr-tab-4" hidden>
+        <div class="story__text">
+          <p class="story__year">2026</p>
+          <h3>Hosting at home, sharing more</h3>
+          <p>We hosted the last round of our Robot Games season at KNUBA and earned the Reach Award in Vilnius. Over the summer, through heavy shelling, we built our own position sensor and a second version of the water drone. In autumn we opened a new season of open trainings in a Vyshhorod shelter.</p>
+          <ul class="story__moments"><li>Feb: Robot Games season finale at KNUBA</li><li>Mar: Reach Award, Lithuania Championship</li><li>May: water drone’s first open-water test</li><li>Aug: our odometry module</li><li>Oct: first open training of 2026-27</li></ul>
+        </div>
+        <div class="story__photos"><img src="images/photos/reach-award-2026.jpg" alt="The Reach Award at the Lithuania Championship, March 2026" loading="lazy" width="1200" height="900"><img src="images/photos/robot-games-finale-2026.jpg" alt="The Robot Games season finale, February 2026" loading="lazy" width="1080" height="967"></div>
+      </div>
+
+      <div class="story__panel" role="tabpanel" id="yr-panel-5" aria-labelledby="yr-tab-5" hidden>
+        <div class="story__text">
+          <p class="story__year">2027+</p>
+          <h3>What comes next</h3>
+          <p>Our founders are becoming mentors and a new captain is taking over. We’ll keep preparing for international FTC competitions, run open trainings for new teams, add more events for younger children, and give our water drone the sensors it needs for real research.</p>
+          <ul class="story__moments"><li>Founders become mentors</li><li>A new captain</li><li>Water drone sensors</li><li>More events for children</li></ul>
+        </div>
+        <div class="story__photos"><img src="images/photos/team-with-robots.jpg" alt="UkrainiX with its robots and banner" loading="lazy" width="1200" height="900"><img src="images/photo-yellow.svg" alt="The water drone" loading="lazy" width="800" height="600"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     OUR MOST EXPERIENCED (dark band, slider). One <article class="slide"> per person.
+     Check consent before publishing names and photos of members under 18.
+     ===================================================================== -->
+<section class="section section--dark" id="people" aria-labelledby="people-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title section-title--two-tone" id="people-title"><span>Our most</span> <span>experienced</span></h2>
+        <p class="section-lead">UkrainiX is run by students, with team parents as mentors. Meet the people who have been with the team from the start and who now teach the next generation.</p>
+      </div>
+    </div>
+
+    <div class="slider slider--people" data-slider>
+      <button class="round-btn round-btn--light slider__prev" type="button" data-prev aria-label="Previous person"><svg aria-hidden="true" class="icon"><use href="#i-arrow-left"></use></svg></button>
+      <div class="slider__frame">
+        <div class="slider__track" tabindex="0" role="region" aria-label="People, scroll sideways">
+
+          <article class="slide person">
+            <img class="person__photo" src="images/photos/ihor.jpg" alt="Ihor Honcharenko" loading="lazy" width="1200" height="801" style="object-position: 60% 30%">
+            <div class="person__text">
+              <p class="person__top"><span class="pill pill--yellow">Founder</span><span class="person__count">01 <span>/ 04</span></span></p>
+              <h3 class="person__name">Ihor Honcharenko</h3>
+              <p class="person__role">Captain 2024-26, now a mentor</p>
+              <p>Ihor captained Team Ukraine at the FIRST Global Challenge in Geneva in 2022 and in Singapore in 2023, then spent a season on a Lithuanian FTC team before coming home to start UkrainiX. He led the team through its first two seasons and, now a physics student, is moving into a mentor role.</p>
+              <ul class="chips chips--light"><li>Captain</li><li>Mentor</li></ul>
+            </div>
+          </article>
+
+          <article class="slide person">
+            <img class="person__photo" src="images/photos/hlib.jpg" alt="Hlib Avdiievskyi" loading="lazy" width="714" height="1200" style="object-position: 50% 4%">
+            <div class="person__text">
+              <p class="person__top"><span></span><span class="person__count">02 <span>/ 04</span></span></p>
+              <h3 class="person__name">Hlib Avdiievskyi</h3>
+              <p class="person__role">Lead builder and driver, now a mentor</p>
+              <p>One of the four founders. Hlib competed in LEGO robotics and, in 2023, at the FIRST Global Challenge for Ukraine. He built and drove our robots and led the water drone project. Now a university student, he’s moving into a mentor role.</p>
+              <ul class="chips chips--light"><li>Builder</li><li>Driver</li><li>Water drone</li></ul>
+            </div>
+          </article>
+
+          <!-- Under 18: check consent for full name and photo before publishing -->
+          <article class="slide person">
+            <img class="person__photo" src="images/photo-yellow.svg" alt="Kostiantyn Dumanchuk" loading="lazy" width="800" height="600">
+            <div class="person__text">
+              <p class="person__top"><span></span><span class="person__count">03 <span>/ 04</span></span></p>
+              <h3 class="person__name">Kostiantyn Dumanchuk</h3>
+              <p class="person__role">CAD and 3D printing</p>
+              <p>Kostiantyn joined in summer 2024. He designs our parts on the computer and 3D-prints them, judges at robotics festivals for younger students, and is taking over as team captain.</p>
+              <ul class="chips chips--light"><li>CAD</li><li>3D printing</li><li>Captain</li></ul>
+            </div>
+          </article>
+
+          <article class="slide person">
+            <img class="person__photo" src="images/photo-cream.svg" alt="Maryna Honcharenko" loading="lazy" width="800" height="600">
+            <div class="person__text">
+              <p class="person__top"><span class="pill pill--yellow">Main mentor</span><span class="person__count">04 <span>/ 04</span></span></p>
+              <h3 class="person__name">Maryna Honcharenko</h3>
+              <p class="person__role">Lead mentor since 2024</p>
+              <p>Maryna has coached students in LEGO robotics competitions and mentored FGC Team Ukraine in 2023. Like all our mentors, she’s a team parent.</p>
+              <ul class="chips chips--light"><li>LEGO robotics</li><li>FGC</li><li>Mentor</li></ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+      <button class="round-btn round-btn--light round-btn--solid slider__next" type="button" data-next aria-label="Next person"><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     CONTACT
+     ===================================================================== -->
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <span class="triangle triangle--contact-blue" aria-hidden="true"></span>
+  <span class="triangle triangle--contact-orange" aria-hidden="true"></span>
+  <div class="container contact__inner">
+    <div>
+      <h2 class="section-title" id="contact-title">Want to get to know us closer?</h2>
+      <p class="section-lead">Want to join the team, start a team at your school, support us or write about us? We’d love to hear from you. Email us, message us on Telegram, or find us on Instagram and Facebook.</p>
+    </div>
+
+    <!-- CONTACTS: one <li> per contact. To add one, copy a whole <li>...</li> line. -->
+    <div class="contact__card">
+      <h3 class="contact__card-title">Write to us</h3>
+      <ul class="contact__list">
+        <li><a href="mailto:ukrainix.ftc@gmail.com"><span class="contact__icon"><svg aria-hidden="true" class="icon"><use href="#i-mail"></use></svg></span><span><small>Email</small><b>ukrainix.ftc@gmail.com</b></span><svg aria-hidden="true" class="icon contact__go"><use href="#i-arrow"></use></svg></a></li>
+        <li><a href="https://t.me/wilofer" target="_blank" rel="noopener"><span class="contact__icon"><svg aria-hidden="true" class="icon"><use href="#i-send"></use></svg></span><span><small>Telegram · UkrainiX team</small><b>@wilofer</b></span><svg aria-hidden="true" class="icon contact__go"><use href="#i-external"></use></svg></a></li>
+        <li><a href="https://t.me/MarynGo" target="_blank" rel="noopener"><span class="contact__icon"><svg aria-hidden="true" class="icon"><use href="#i-send"></use></svg></span><span><small>Telegram · Maryna, main mentor</small><b>@MarynGo</b></span><svg aria-hidden="true" class="icon contact__go"><use href="#i-external"></use></svg></a></li>
+        <li><a href="https://www.instagram.com/ukrainix_ftc/" target="_blank" rel="noopener"><span class="contact__icon"><svg aria-hidden="true" class="icon"><use href="#i-instagram"></use></svg></span><span><small>Instagram</small><b>@ukrainix_ftc</b></span><svg aria-hidden="true" class="icon contact__go"><use href="#i-external"></use></svg></a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61555867451798" target="_blank" rel="noopener"><span class="contact__icon"><svg aria-hidden="true" class="icon"><use href="#i-facebook"></use></svg></span><span><small>Facebook</small><b>UkrainiX</b></span><svg aria-hidden="true" class="icon contact__go"><use href="#i-external"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =====================================================================
+     FOOTER
+     ===================================================================== -->
+<footer class="site-footer">
+  <img class="site-footer__cat" src="images/logo/cat.svg" alt="" width="190" height="168">
+  <div class="cross-stitch" aria-hidden="true"></div>
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <img class="site-footer__logo" src="images/logo/logo.svg" alt="UkrainiX" width="147" height="100">
+      <p>UkrainiX is a student robotics team from Kyiv, Ukraine. We compete in FIRST Tech Challenge as team #25709 and help robotics grow in Ukraine, despite the war.</p>
+      <p class="socials">
+        <a href="https://www.instagram.com/ukrainix_ftc/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true" class="icon"><use href="#i-instagram"></use></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61555867451798" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true" class="icon"><use href="#i-facebook"></use></svg></a>
+      </p>
+    </div>
+    <nav class="site-footer__col" aria-label="Explore">
+      <h2>Explore</h2>
+      <a href="#news">News</a><a href="#what-we-do">What we do</a><a href="#events">Events</a><a href="#story">Our story</a>
+    </nav>
+    <nav class="site-footer__col" aria-label="Team">
+      <h2>Team</h2>
+      <a href="#partners">Partners</a><a href="#sister-teams">Sister teams</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#people">People</a>
+    </nav>
+    <div class="site-footer__col">
+      <h2>Contact</h2>
+      <a href="mailto:ukrainix.ftc@gmail.com">Email</a>
+      <a href="https://www.instagram.com/ukrainix_ftc/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=61555867451798" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://t.me/wilofer" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </div>
+  <div class="site-footer__bar">
+    <div class="container site-footer__bar-inner">
+      <span>© 2026 <b>UKRAINIX</b> · FTC team #25709 · Kyiv, Ukraine</span>
+      <span>FIRST® and FIRST Tech Challenge are trademarks of FIRST. Cat illustration: <a href="https://www.magnific.com/" target="_blank" rel="noopener">Designed by Magnific</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
